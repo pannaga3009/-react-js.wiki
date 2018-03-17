@@ -4,7 +4,7 @@ Classes , Properties and Methods
 
 * properties are like "variables attached to classes/objects".
 
-```
+```javascript
 constructor () {
 this.myProperty = 'value'
 }
@@ -13,7 +13,7 @@ myproperty = 'value'
 ```
 * Methods are like functions attached to classes objects 
 
-```
+```javascript
 myMethod()
 {...
 }
@@ -100,7 +100,7 @@ console.log(num1,num2);
 
 2) Object Destructuring 
 
-```
+```javascript
 {name} = {name :'Max',age:28}  //name- property name
  console.log(name) //Max
  console.log(age)//undefined
@@ -108,7 +108,7 @@ console.log(num1,num2);
 
 * Reference and Primitive type reference 
 
-```
+```javascript
 const numbers =1; //Primitive type
 const num2 = number; //
 console.log(num2);
@@ -121,7 +121,7 @@ name: 'max'
 const secondperson = person;
 person.name = 'mani'
 console.log(secondperson);
-```
+```javascript
 Another way which not only points but actually copies
 
 * object and arrays are reference type if we reassign them you are copying the pointer not the value therefore the 
@@ -142,7 +142,7 @@ console.log(secondperson);
 
 * Refreshing array functions
 
-```
+```javascript
 const numbers = [1,2,3];
 const doubleNumArray = numbers.map ((num) => {
 return num *2;
